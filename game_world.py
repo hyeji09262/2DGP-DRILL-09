@@ -1,7 +1,7 @@
 # world[0]: background, world[1]: object
 world = [[],[],[]]
 
-def add_object(o, depth = 1):
+def add_object(o, depth = 2):
     world[depth].append(o)
 
 def remove_object(o):
